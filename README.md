@@ -93,8 +93,8 @@
 <tr><th align="center">Seen</th><th align="center">Unseen</th><th align="center">Seen</th><th align="center">Unseen</th></tr>
 </thead>
 <tbody>
-<tr><td align="center">0.075</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-<tr><td align="center">0.15</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
+<tr><td align="center">0.05</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
+<tr><td align="center">0.15</td><td align="center">1.59</td><td align="center">1.99</td><td align="center">24.34</td><td align="center">0.64</td><td align="center">31.23</td><td align="center">14.04</td><td align="center">6.06</td><td align="center">9.86</td><td align="center">12.05</td><td align="center">9.89</td><td align="center">19.30</td><td align="center">11.91</td></tr>
 <tr><td align="center">0.30</td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
 </tbody>
 </table>
