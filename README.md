@@ -22,7 +22,7 @@
 </tbody>
 </table>
 
-## EER results of DPG-MoE using CFM and K-means prototypes (%)
+## Results of DPG-MoE using CFM and K-means prototypes in terms of EER (%)
 
 <table>
 <thead>
@@ -35,7 +35,7 @@
 </tbody>
 </table>
 
-## Sensitivity to the routing alignment loss weight λ (EER %)
+## Sensitivity to the routing alignment loss weight λ in terms of EER (%)
 
 <table>
 <thead>
@@ -49,7 +49,7 @@
 </tbody>
 </table>
 
-## Sensitivity to the routing alignment temperature τ (EER %)
+## Sensitivity to the routing alignment temperature τ in terms of EER (%)
 
 <table>
 <thead>
@@ -63,7 +63,7 @@
 </tbody>
 </table>
 
-## Sensitivity to the fusion coefficient α (EER %)
+## Sensitivity to the fusion coefficient α in terms of EER (%)
 
 <table>
 <thead>
@@ -81,20 +81,5 @@
 <tr><td align="center">0.10</td><td align="center">0.67</td><td align="center">0.89</td><td align="center">24.36</td><td align="center">0.14</td><td align="center">20.88</td><td align="center">13.12</td><td align="center">6.05</td><td align="center">9.25</td><td align="center">10.57</td><td align="center">9.36</td><td align="center">20.44</td><td align="center">10.52</td></tr>
 <tr><td align="center">0.20</td><td align="center">0.63</td><td align="center">0.93</td><td align="center">24.29</td><td align="center">0.15</td><td align="center">23.77</td><td align="center">13.32</td><td align="center"><strong>6.00</strong></td><td align="center">9.30</td><td align="center">10.79</td><td align="center">9.39</td><td align="center">20.01</td><td align="center">10.78</td></tr>
 <tr><td align="center">0.50</td><td align="center"><strong>0.59</strong></td><td align="center">1.08</td><td align="center"><strong>24.13</strong></td><td align="center">0.18</td><td align="center">26.32</td><td align="center">13.49</td><td align="center">6.01</td><td align="center">9.40</td><td align="center">11.08</td><td align="center">9.48</td><td align="center"><strong>19.48</strong></td><td align="center">11.02</td></tr>
-</tbody>
-</table>
-
-## Performance comparison of fused systems (EER %)
-
-<table>
-<thead>
-<tr><th align="center" rowspan="2">Systems</th><th align="center" rowspan="2">19LA</th><th align="center" colspan="2">CFAD</th><th align="center" colspan="2">Codecfake</th><th align="center" rowspan="2">21LA</th><th align="center" rowspan="2">21DF</th><th align="center" rowspan="2">ADD2022</th><th align="center" rowspan="2">CD-ADD</th><th align="center" rowspan="2">ITW</th><th align="center" rowspan="2">SONAR</th><th align="center" rowspan="2">Mean</th></tr>
-<tr><th align="center">Seen</th><th align="center">Unseen</th><th align="center">Seen</th><th align="center">Unseen</th></tr>
-</thead>
-<tbody>
-<tr><td align="center">Feature-Concat MoE-C [16]</td><td align="center">0.75</td><td align="center">0.96</td><td align="center">24.28</td><td align="center">0.14</td><td align="center">16.77</td><td align="center"><strong>12.64</strong></td><td align="center">7.07</td><td align="center">9.61</td><td align="center">11.07</td><td align="center">11.55</td><td align="center">21.63</td><td align="center">10.59</td></tr>
-<tr><td align="center">Transformer-Gated MoE-C [18]</td><td align="center">0.75</td><td align="center">0.89</td><td align="center"><strong>24.27</strong></td><td align="center">0.14</td><td align="center">16.28</td><td align="center">13.11</td><td align="center">7.51</td><td align="center">9.60</td><td align="center">11.18</td><td align="center">11.85</td><td align="center">21.50</td><td align="center">10.64</td></tr>
-<tr><td align="center">Ensemble-C [19]</td><td align="center">0.74</td><td align="center"><strong>0.59</strong></td><td align="center">24.28</td><td align="center">0.14</td><td align="center">16.26</td><td align="center">13.81</td><td align="center">11.33</td><td align="center">9.48</td><td align="center">13.07</td><td align="center">11.12</td><td align="center">21.33</td><td align="center">11.11</td></tr>
-<tr><td align="center">DPG-MoE-C</td><td align="center"><strong>0.73</strong></td><td align="center">0.71</td><td align="center">24.31</td><td align="center"><strong>0.13</strong></td><td align="center"><strong>16.16</strong></td><td align="center">12.88</td><td align="center"><strong>6.81</strong></td><td align="center"><strong>9.10</strong></td><td align="center"><strong>10.39</strong></td><td align="center"><strong>9.20</strong></td><td align="center"><strong>20.79</strong></td><td align="center"><strong>10.11</strong></td></tr>
 </tbody>
 </table>
