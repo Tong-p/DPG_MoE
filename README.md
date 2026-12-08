@@ -22,7 +22,7 @@
 </tbody>
 </table>
 
-## Results of DPG-MoE using CFM and K-means prototypes in terms of EER (%)
+## Results of DPG-MoE with different domain prototype generation methods in terms of EER (%)
 
 <table>
 <thead>
