@@ -5,7 +5,7 @@
 <table>
 <thead>
 <tr><th align="center" rowspan="2">Test condition</th><th align="center" colspan="3">w/o L<sub>domain</sub></th><th align="center" colspan="3">w/ L<sub>domain</sub></th></tr>
-<tr><th align="center">ASV19 expert</th><th align="center">CFAD expert</th><th align="center">Codecfake expert</th><th align="center">ASV19 expert</th><th align="center">CFAD expert</th><th align="center">Codecfake expert</th></tr>
+<tr><th align="center">19LA expert</th><th align="center">CFAD expert</th><th align="center">Codecfake expert</th><th align="center">19LA expert</th><th align="center">CFAD expert</th><th align="center">Codecfake expert</th></tr>
 </thead>
 <tbody>
 <tr><td align="center">19LA</td><td align="center">3.34</td><td align="center">10.04</td><td align="center">86.62</td><td align="center">31.81</td><td align="center">26.42</td><td align="center">41.77</td></tr>
